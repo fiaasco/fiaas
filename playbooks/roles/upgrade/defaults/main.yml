@@ -1,7 +1,7 @@
 ---
 # description: ansible apt module upgrade mode
 # choices: ['safe', 'dist', 'full']
-upgrade_mode: safe
+upgrade_mode: dist
 
 # keep configurations by default for normal security upgrades
 dpkg_options: force-confold,force-confdef
